@@ -1,0 +1,23 @@
+{
+  "name": "torpekejs",
+  "version": "1.0.0",
+  "description": "NodeJS+EJS",
+  "license": "ISC",
+  "author": "TK",
+  "type": "commonjs",
+  "main": "server",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "ejs": "^7.0.2",
+    "express": "^5.3.0",
+    "mysql": "^2.18.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
