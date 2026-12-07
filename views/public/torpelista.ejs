@@ -1,0 +1,37 @@
+<h3>Törpelista</h3>
+
+<a href="/new" class="btn btn-primary mb-3">Új törpe hozzáadása</a>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>#</th>
+            <th scope="col">Név</th>
+            <th scope="col">Klán</th>
+            <th scope="col">Nem</th>
+            <th scope="col">Súly</th>
+            <th scope="col">Magasság</th>
+        </tr>
+    </thead>
+    <tbody>
+        <% torpek.forEach((torpe, index) => { %>
+            <tr>
+                <th><%= index + 1 %>.</th>
+                <td><%= torpe.nev %></td>
+                <td><%= torpe.klan %></td>
+                <td><%= torpe.nem %></td>
+                <td><%= torpe.suly %></td>
+                <td><%= torpe.magassag %></td>
+                <td class="text-end">
+                    <a href="/edit/<%= torpe.id %>" class="btn btn-sm btn-warning">Szerkeszt</a>
+                    <a href="/delete/<%= torpe.id %>" class="btn btn-sm btn-danger">Töröl</a>
+                </td>
+            </tr>
+        <% }); %>
+    </tbody>
+    <tfoot>
+        <tr>
+            <td colspan="6">Összesen: <%= torpek.length %> törpe</td>
+        </tr>
+    </tfoot>
+</table>
